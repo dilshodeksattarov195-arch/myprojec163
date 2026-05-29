@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "sessionvelete",
+        "uuid": 1514433,
+        "checksum": "zs4ryu"
+    },
+    "settings": {
+        "retries": 5,
+        "enabled": true,
+        "mode": "debug"
+    }
+}
